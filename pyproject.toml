@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voucher-rent-check"
+version = "0.1.0"
+description = "Offline verifier for synthetic HUD Housing Choice Voucher income, TTP, HAP, and 40% cap calculations."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["hud", "hcv", "hotma", "housing", "fintech", "compliance", "validation", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+voucher-rent-check = "voucher_rent_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/voucher-rent-check"
+Repository = "https://github.com/bde-labs/voucher-rent-check"
+Issues = "https://github.com/bde-labs/voucher-rent-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["voucher_rent_check*"]
+
+[tool.setuptools.package-data]
+voucher_rent_check = ["rules.json"]
