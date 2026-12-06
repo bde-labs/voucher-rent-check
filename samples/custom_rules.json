@@ -1,0 +1,40 @@
+{
+  "as_of": "2026-11-30",
+  "rule_sets": {
+    "pre_hotma": {
+      "dependent": 480,
+      "elderly_disabled": 400,
+      "medical_threshold": "0.03"
+    },
+    "hotma_2026": {
+      "dependent": 500,
+      "elderly_disabled": 550,
+      "medical_threshold": "0.10"
+    },
+    "hotma_2027": {
+      "dependent": 525,
+      "elderly_disabled": 575,
+      "medical_threshold": "0.10"
+    }
+  },
+  "phase_in_thresholds": [
+    "0.05",
+    "0.075",
+    "0.10"
+  ],
+  "hardship_threshold": "0.05",
+  "min_rent_max": 50,
+  "basic_range": [
+    "0.90",
+    "1.10"
+  ],
+  "initial_occupancy_cap": "0.40",
+  "sources": {
+    "adjusted_income": "24 CFR 5.611(a), (c)",
+    "ttp_and_min_rent": "24 CFR 5.628, 5.630",
+    "payment_standard": "24 CFR 982.503(b)-(c), 982.505(c)(1)",
+    "hap_and_cap": "24 CFR 982.505(b), 982.508",
+    "hotma_compliance": "HUD Notice PIH 2026-15 (May 14, 2026)",
+    "inflationary_adjustments": "HUD CY2026 and CY2027 inflationary adjustment tables, corroborated by Indiana IHCDA Notice RED-26-34 (Aug 5, 2026); automated fetches to HUD USER returned HTTP 202"
+  }
+}
